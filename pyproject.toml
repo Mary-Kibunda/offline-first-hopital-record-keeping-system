@@ -1,0 +1,22 @@
+[project]
+name = "backend2"
+version = "0.1.0"
+description = "An offline-first medical record-keeping system"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.19.1",
+    "fastapi-cli>=0.0.32",
+    "fastapi[standard]>=0.141.1",
+    "bcrypt>=5.0.0",
+    "psycopg[binary]>=3.3.5",
+    "python-dotenv>=1.2.3",
+    "python-jose[cryptography]>=3.5.0",
+    "sqlalchemy>=2.0.52",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+]
